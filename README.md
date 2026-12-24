@@ -4,7 +4,7 @@ A static site: plain HTML, CSS and a little JavaScript. There is nothing to inst
 
 ## Before going live
 
-Search and replace these across all files (they appear on the home page and in every project's footer):
+Search and replace these across all files (they appear in the footer of every page):
 
 | Placeholder | Replace with |
 | --- | --- |
@@ -43,7 +43,7 @@ The site appears at `https://USERNAME.github.io/REPOSITORY/`. All paths are rela
 index.html          home page
 work/<project>/     one page per project
 css/style.css       all styles; colours are at the top
-js/main.js          discipline preview and filter on the home page
+js/main.js          discipline filter on the home page
 img/                artwork; -800 files are the smaller versions for phones
 fonts/              Instrument Sans and EB Garamond (SIL Open Font License)
 404.html            shown for unknown addresses

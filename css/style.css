@@ -38,13 +38,25 @@ a:hover{color:var(--red)}
 .stage{height:clamp(230px,23vw,350px);display:flex;justify-content:flex-end;align-items:center;padding:12px 0}
 .id-card{height:92%;width:auto;max-width:92%;object-fit:contain;border-radius:20px;margin-right:1.5%;transform:rotate(4deg);transition:transform .5s var(--ease)}
 .id-card:hover{transform:none}
-.shots{width:100%;height:92%;display:flex;gap:12px}
-.shots img{flex:1 1 0;min-width:0;height:100%;object-fit:cover;border-radius:20px;animation:rise .45s var(--ease)}
-@keyframes rise{from{transform:translateY(28px)}}
 .cover-title{width:100%;height:auto}
 .disciplines{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 28px;padding:28px 0 20px;font-size:clamp(15px,1.35vw,20px);font-weight:600}
 .disciplines a{display:flex;align-items:center;min-height:44px}
 .is-filtered .disciplines a:not([aria-current]):not(:hover){color:var(--grey)}
+
+/* Home: cover on phones. The card, title and disciplines fill the first screen. */
+@media (max-width:640px){
+  /* The header is always two 44px rows here, so the cover can fill what is left of the screen */
+  .site-header{padding:10px 0;font-size:13px}
+  .site-header nav{flex-basis:100%}
+  .hero{display:flex;flex-direction:column;min-height:calc(100vh - 108px);min-height:calc(100svh - 108px);padding-bottom:16px}
+  .stage{height:auto;justify-content:center;margin-top:auto;padding:28px 0 26px}
+  .id-card{width:min(86%,400px);height:auto;max-width:none;margin-right:0}
+  .cover-title{width:min(70%,310px);margin:0 auto}
+  .disciplines{display:grid;grid-template-columns:1fr 1fr;gap:0 16px;margin-top:auto;padding:36px 0 0;font-size:clamp(14px,4.2vw,17px)}
+  .disciplines a{min-height:48px;border-top:1px solid var(--rule)}
+  .disciplines a:nth-last-child(-n+2){border-bottom:1px solid var(--rule)}
+  .hero+.work{border-top:0;margin-top:0}
+}
 
 /* Home: work grid */
 .work{border-top:1px solid var(--rule);margin-top:12px;padding-top:24px;scroll-margin-top:0}
@@ -73,16 +85,23 @@ a:hover{color:var(--red)}
 /* Home: about + contact */
 .about{display:flex;flex-wrap:wrap;gap:40px 16px;border-top:1px solid var(--rule);margin-top:clamp(72px,9vw,128px);padding-top:40px}
 .about h2{flex:5 1 300px}
-.about h2 img{width:clamp(200px,25vw,380px);height:auto}
+.about h2 img{width:clamp(235px,29.4vw,447px);height:auto}
 .about-text{flex:7 1 560px;min-width:0;display:flex;flex-direction:column;gap:32px}
 .lead{font-size:clamp(24px,2.4vw,36px);line-height:1.28;font-weight:500;letter-spacing:-.02em;text-wrap:pretty}
 .columns{display:flex;flex-wrap:wrap;gap:20px 40px;color:#dedbd8}
 .columns p{flex:1 1 280px;text-wrap:pretty}
 .contact{border-top:1px solid var(--rule);margin-top:clamp(72px,9vw,128px);padding:32px 0 28px}
 .contact-links{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 40px;font-size:clamp(20px,1.8vw,26px);font-weight:500;letter-spacing:-.01em}
-.thanks{width:100%;height:auto;margin:clamp(56px,9vw,140px) 0 28px}
+.contact .small{margin-top:clamp(40px,5vw,72px)}
 .small{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 28px;font-size:14px;font-weight:600}
 .small div{display:flex;flex-wrap:wrap;gap:0 28px}
+/* Contact on phones: one link per row, same index look as the cover disciplines */
+@media (max-width:640px){
+  .contact{padding-top:0}
+  .contact-links{flex-direction:column;gap:0;font-size:17px;font-weight:600;letter-spacing:0}
+  .contact-links a{min-height:52px;border-bottom:1px solid var(--rule);overflow-wrap:anywhere}
+  .contact .small{margin-top:28px}
+}
 
 /* Case study */
 .case{display:flex;flex-direction:column;gap:12px;padding-top:24px;font-size:17px}
