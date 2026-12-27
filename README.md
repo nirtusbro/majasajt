@@ -41,6 +41,7 @@ admin/              the admin page
 css/style.css       all styles; colours are at the top
 js/main.js          discipline filter on the home page
 img/                artwork; -800 files are the smaller versions for phones
+img/social-share.png  picture shown when a link is shared (address set in build.js)
 fonts/              Instrument Sans and EB Garamond (SIL Open Font License)
 404.html            shown for unknown addresses
 .nojekyll           tells GitHub Pages to serve the files as they are

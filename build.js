@@ -14,6 +14,8 @@ const readJson = (file) => {
 const site = readJson('data/site.json');
 const projects = readJson('data/projects.json');
 const CV = 'maja-pavic-cv-2026.pdf';
+// Social networks need the full address of the share picture (1200 x 630), so the domain is set here.
+const SHARE_IMAGE = 'https://majapavic.design/img/social-share.png';
 
 const esc = (s) => String(s)
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -115,6 +117,12 @@ function head(rel, title, description) {
 <meta property="og:type" content="website">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
+<meta property="og:image" content="${SHARE_IMAGE}">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Maja’s Portfolio, with the designer ID card of Maja Pavić">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="${rel}favicon.svg" type="image/svg+xml">
 <link rel="preload" href="${rel}fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${rel}css/style.css">
