@@ -1,0 +1,50 @@
+{
+  "name": "Maja Pavić",
+  "title": "Maja Pavić, Graphic Designer",
+  "header": "MAJA PAVIĆ x PORTFOLIO • 2026",
+  "description": "Portfolio of Maja Pavić, Senior Graphic Designer: visual identity, packaging, UX/UI, publication, CSR and social media.",
+  "email": "pavmaja@outlook.com",
+  "linkedin": "https://www.linkedin.com/in/majapavic/",
+  "instagram": "https://www.instagram.com/si1ueta/",
+  "cvName": "Maja Pavic CV 2026.pdf",
+  "idCard": {
+    "src": "img/id-card.webp",
+    "small": "img/id-card-800.webp",
+    "w": 1637,
+    "h": 993,
+    "alt": "Meet the designer. The holder of this card is a certified design nerd. Name: Maja Pavić. Specialty: Graphic design. Believes in: Less is more. ID No. 001. Valid: 2026 to forever."
+  },
+  "about": {
+    "lead": "Hello, my name is Maja, in case you missed it at the very top of this page. I am a Senior Graphic Designer at Popular Communications, with 5 years of experience turning ideas into visual stories.",
+    "text": [
+      "My work spans a wide range of design disciplines, from packaging and visual identities (two of my absolute favourites) to digital campaigns, social media, and, more recently, UX/UI design — an area I’ve grown particularly curious about. To me, design is where creativity meets problem-solving. I love taking ideas and concepts and transforming them into meaningful, effective visual narratives that not only look good but communicate something. I’m equally comfortable thinking big-picture and obsessing over the tiniest details.",
+      "Over the years, I’ve been developing my own visual language and style, and one of the things I enjoy most is seeing how it continues to evolve. I have a soft spot for thoughtful, well-crafted design, but I believe simplicity and clarity are often what make a visual truly powerful. Outside of work, I’m pretty much a design, tech and art geek. I love exploring new tools, discovering fresh perspectives, and finding inspiration in things that might not seem design-related at first."
+    ]
+  },
+  "disciplines": [
+    {
+      "key": "VI",
+      "label": "VISUAL IDENTITY"
+    },
+    {
+      "key": "PK",
+      "label": "PACKAGING"
+    },
+    {
+      "key": "UX",
+      "label": "UX/UI"
+    },
+    {
+      "key": "PB",
+      "label": "PUBLICATION"
+    },
+    {
+      "key": "CS",
+      "label": "CSR"
+    },
+    {
+      "key": "SM",
+      "label": "SOCIAL MEDIA"
+    }
+  ]
+}

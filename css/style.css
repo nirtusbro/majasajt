@@ -144,3 +144,8 @@ a:hover{color:var(--red)}
   .zoom:hover img{transform:none}
   @view-transition{navigation:none}
 }
+
+/* Project name set as text, for projects without title artwork (img/title-*.svg). --fs is worked out by build.js. */
+.title-text{container-type:inline-size;font-size:inherit;font-weight:700;color:var(--paper)}
+.title-text span{display:block;font-size:clamp(28px,calc(var(--fs)*1cqw),130px);line-height:1;letter-spacing:-.04em;overflow-wrap:anywhere}
+.title-text em{font:italic 400 1.17em/.9 "EB Garamond",Garamond,serif;letter-spacing:0;color:#7f7f7f}

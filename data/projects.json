@@ -1,0 +1,1110 @@
+[
+ {
+  "slug": "onwa",
+  "title": "ONWA",
+  "cardTitle": "ONWA",
+  "discipline": "VI",
+  "size": "wide",
+  "services": "Visual identity",
+  "industry": "Fashion",
+  "year": "2022",
+  "titleArt": {
+   "src": "img/title-onwa.svg",
+   "w": 497,
+   "h": 116,
+   "width": 57.2
+  },
+  "text": [
+   "The project involved creating a logo and visual identity for ONWA, a menstrual underwear brand. ONWA means “moon” and “month” in the Igbo language, serving as the conceptual inspiration for the development of the brand’s visual elements, drawing on the symbolism of the moon and natural cycles. The color palette is built around natural, earthy tones that communicate the organic origins of the materials and the brand’s philosophy.",
+   "Through experimenting with various print finishes and materials, the identity was given a refined, premium feel, balancing natural simplicity with sophistication."
+  ],
+  "hero": {
+   "src": "img/onwa-01.webp",
+   "small": "img/onwa-01-800.webp",
+   "w": 1329,
+   "h": 1372,
+   "alt": "ONWA business cards in green, blush and terracotta scattered over a model"
+  },
+  "gallery": [
+   {
+    "columns": [
+     {
+      "lines": [
+       {
+        "src": "img/onwa-02.webp",
+        "small": "img/onwa-02-800.webp",
+        "w": 1317,
+        "h": 1363,
+        "alt": "Embossed terracotta ONWA boxes in dappled light",
+        "crop": [
+         1317,
+         1364
+        ],
+        "next": true
+       }
+      ]
+     },
+     {
+      "lines": [
+       {
+        "src": "img/onwa-03.webp",
+        "small": "img/onwa-03-800.webp",
+        "w": 1316,
+        "h": 671,
+        "alt": "Green ONWA card on patterned tissue paper",
+        "crop": [
+         1317,
+         672
+        ]
+       },
+       [
+        {
+         "src": "img/onwa-04.webp",
+         "w": 644,
+         "h": 664,
+         "alt": "ONWA wordmark over a studio photograph",
+         "crop": [
+          644,
+          664
+         ]
+        },
+        {
+         "src": "img/onwa-05.webp",
+         "w": 644,
+         "h": 664,
+         "alt": "ONWA hang tags with a moon cut-out",
+         "crop": [
+          644,
+          664
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "src": "img/onwa-06.webp",
+    "small": "img/onwa-06-800.webp",
+    "w": 2664,
+    "h": 1363,
+    "alt": "ONWA posters in a shop window"
+   }
+  ]
+ },
+ {
+  "slug": "nnnjm-x-grand",
+  "title": "NNNJM x Grand",
+  "cardTitle": "NNNJM",
+  "cardAccent": "x Grand",
+  "discipline": "VI",
+  "size": "slim",
+  "services": "Visual identity",
+  "industry": "FoodxParty",
+  "year": "2026",
+  "titleArt": {
+   "src": "img/title-nnnjm-x-grand.svg",
+   "w": 566,
+   "h": 213,
+   "width": 65.1
+  },
+  "text": [
+   "Grand kafa was a sponsor of the NNNJM party, a music event that brings together a young, urban crowd. Since the Grand brand is somewhat perceived as old-school, the goal was to create an event identity that would resonate with this target audience.",
+   "Vibrant colors, minimalist typography, and symbols dominate the materials, complemented by a custom-illustrated coffee cup mascot I created for the branding. The rollout also included fun stickers—a favorite among this audience—along with tote bags, paper cups, and various other branded materials, all tailored to the same aesthetic."
+  ],
+  "hero": {
+   "src": "img/nnnjm-x-grand-01.webp",
+   "small": "img/nnnjm-x-grand-01-800.webp",
+   "w": 1329,
+   "h": 1372,
+   "alt": "Round orange sticker reading Kafa radi, telo igra over a party crowd"
+  },
+  "gallery": [
+   {
+    "columns": [
+     {
+      "lines": [
+       {
+        "src": "img/nnnjm-x-grand-02.webp",
+        "small": "img/nnnjm-x-grand-02-800.webp",
+        "w": 1317,
+        "h": 1250,
+        "alt": "Festival banners in purple, red and teal",
+        "crop": [
+         1317,
+         1364
+        ],
+        "next": true
+       }
+      ]
+     },
+     {
+      "lines": [
+       [
+        {
+         "src": "img/nnnjm-x-grand-03.webp",
+         "w": 644,
+         "h": 664,
+         "alt": "Green paper cups with the coffee cup mascot",
+         "crop": [
+          644,
+          664
+         ]
+        },
+        {
+         "src": "img/nnnjm-x-grand-04.webp",
+         "w": 644,
+         "h": 664,
+         "alt": "Tote bag with the coffee cup mascot",
+         "crop": [
+          644,
+          664
+         ]
+        }
+       ],
+       {
+        "src": "img/nnnjm-x-grand-05.webp",
+        "small": "img/nnnjm-x-grand-05-800.webp",
+        "w": 1317,
+        "h": 671,
+        "alt": "Set of eight event stickers",
+        "crop": [
+         1317,
+         672
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "src": "img/nnnjm-x-grand-06.webp",
+    "small": "img/nnnjm-x-grand-06-800.webp",
+    "w": 2662,
+    "h": 1363,
+    "alt": "Green T-shirt and the coffee cup mascot artwork"
+   }
+  ]
+ },
+ {
+  "slug": "play-with-it",
+  "title": "Play with it",
+  "cardTitle": "PLAY WITH IT",
+  "discipline": "VI",
+  "size": "slim",
+  "services": "Visual identity",
+  "industry": "Art and culture",
+  "year": "2026",
+  "titleArt": {
+   "src": "img/title-play-with-it.svg",
+   "w": 605,
+   "h": 240,
+   "width": 69.6
+  },
+  "text": [
+   "The Italian Embassy was looking for a visual identity for a program encompassing a variety of cultural and other activities. Intended for long-term use, the identity needed to become clear and easily recognizable to the public. My idea was to develop a modular system made of simplified geometric forms, with each shape representing a specific field.",
+   "In addition to its own symbol, each category was assigned a dedicated color—for example, materials for food-related activities are always green, fashion is always red, and so on. Modern yet legible typography supports this clear system, while the colorful symbols can be combined into engaging and playful compositions."
+  ],
+  "hero": {
+   "src": "img/play-with-it-01.webp",
+   "small": "img/play-with-it-01-800.webp",
+   "w": 1329,
+   "h": 1372,
+   "alt": "Play with it logo with five geometric symbols"
+  },
+  "gallery": [
+   {
+    "columns": [
+     {
+      "lines": [
+       {
+        "src": "img/play-with-it-02.webp",
+        "small": "img/play-with-it-02-800.webp",
+        "w": 1316,
+        "h": 672,
+        "alt": "Giant symbol sculptures in a park",
+        "crop": [
+         1317,
+         672
+        ]
+       },
+       {
+        "src": "img/play-with-it-04.webp",
+        "small": "img/play-with-it-04-800.webp",
+        "w": 1316,
+        "h": 672,
+        "alt": "Play with food posts on Instagram",
+        "crop": [
+         1317,
+         672
+        ]
+       }
+      ]
+     },
+     {
+      "lines": [
+       {
+        "src": "img/play-with-it-03.webp",
+        "small": "img/play-with-it-03-800.webp",
+        "w": 1317,
+        "h": 672,
+        "alt": "Symbols scattered around the Play with it wordmark",
+        "crop": [
+         1317,
+         672
+        ],
+        "next": true
+       },
+       {
+        "src": "img/play-with-it-05.webp",
+        "small": "img/play-with-it-05-800.webp",
+        "w": 1317,
+        "h": 672,
+        "alt": "Three street posters on a wall",
+        "crop": [
+         1317,
+         672
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "src": "img/play-with-it-06.webp",
+    "small": "img/play-with-it-06-800.webp",
+    "w": 2664,
+    "h": 1363,
+    "alt": "Play with it billboard among autumn trees"
+   }
+  ]
+ },
+ {
+  "slug": "sweeet",
+  "title": "Sweeet",
+  "cardTitle": "SWEEET",
+  "discipline": "PK",
+  "size": "wide",
+  "services": "Packaging design",
+  "industry": "Food",
+  "year": "2025",
+  "titleArt": {
+   "src": "img/title-sweeet.svg",
+   "w": 657,
+   "h": 116,
+   "width": 75.5
+  },
+  "text": [
+   "The task was to revitalize and modernize Štark’s well-known Sweeet chocolate bar brand. The brief called for a solution that would resonate with a younger target audience while standing out on the shelf.",
+   "The design I created uses bold colors for strong point-of-sale visibility, paired with a large, centered logo that dominates the packaging. The product is shown in cross-section from a hero perspective to clearly showcase the filling, while a matte finish helps reduce glare from shelf lighting."
+  ],
+  "hero": {
+   "src": "img/sweeet-01.webp",
+   "small": "img/sweeet-01-800.webp",
+   "w": 1329,
+   "h": 1372,
+   "alt": "Green Sweeet bar slipped into a jeans pocket"
+  },
+  "focus": [
+   50,
+   88
+  ],
+  "gallery": [
+   {
+    "src": "img/sweeet-02.webp",
+    "small": "img/sweeet-02-800.webp",
+    "w": 2664,
+    "h": 1363,
+    "alt": "Pattern of Sweeet bars in four flavours",
+    "next": true
+   },
+   {
+    "columns": [
+     {
+      "lines": [
+       {
+        "src": "img/sweeet-03.webp",
+        "small": "img/sweeet-03-800.webp",
+        "w": 1317,
+        "h": 1363,
+        "alt": "Woman laughing as she bites a Sweeet bar",
+        "crop": [
+         1317,
+         1364
+        ]
+       }
+      ]
+     },
+     {
+      "lines": [
+       {
+        "src": "img/sweeet-04.webp",
+        "small": "img/sweeet-04-800.webp",
+        "w": 1317,
+        "h": 671,
+        "alt": "Sweeet logo pressed into chocolate",
+        "crop": [
+         1317,
+         672
+        ]
+       },
+       {
+        "src": "img/sweeet-05.webp",
+        "small": "img/sweeet-05-800.webp",
+        "w": 1316,
+        "h": 672,
+        "alt": "Four Sweeet bars floating on yellow",
+        "crop": [
+         1317,
+         672
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "cherry",
+  "title": "Cherry",
+  "cardTitle": "CHERRY",
+  "discipline": "PK",
+  "size": "third",
+  "services": "Packaging design",
+  "industry": "Food",
+  "year": "2025",
+  "titleArt": {
+   "src": "img/title-cherry.svg",
+   "w": 660,
+   "h": 116,
+   "width": 75.8
+  },
+  "text": [
+   "Cherry pralines have long been part of the Štark product portfolio. Previously marketed under the Najlepše želje brand, the brief was to reposition them as an independent brand under the Štark mother brand. As a premium-category product with a higher price point and matching quality, it is frequently purchased as a gift.",
+   "The design solution I created is clean and elegant, featuring modern typography. Special print finishes further elevate the exclusivity of the packaging, including gloss spot UV varnish on the lettering against a matte background, red foil stamping, and blind embossing on the typography."
+  ],
+  "hero": {
+   "src": "img/cherry-01.webp",
+   "small": "img/cherry-01-800.webp",
+   "w": 1328,
+   "h": 1371,
+   "alt": "Cherry praline box standing on a wooden table"
+  },
+  "gallery": [
+   {
+    "columns": [
+     {
+      "lines": [
+       {
+        "src": "img/cherry-02.webp",
+        "small": "img/cherry-02-800.webp",
+        "w": 1317,
+        "h": 1363,
+        "alt": "Open Cherry box showing sixteen pralines",
+        "crop": [
+         1317,
+         1364
+        ]
+       }
+      ]
+     },
+     {
+      "lines": [
+       {
+        "src": "img/cherry-03.webp",
+        "small": "img/cherry-03-800.webp",
+        "w": 1317,
+        "h": 671,
+        "alt": "Close-up of the red foil Cherry lettering",
+        "crop": [
+         1317,
+         672
+        ]
+       },
+       [
+        {
+         "src": "img/cherry-04.webp",
+         "w": 643,
+         "h": 664,
+         "alt": "Hand holding a single praline",
+         "crop": [
+          644,
+          664
+         ]
+        },
+        {
+         "src": "img/cherry-05.webp",
+         "w": 644,
+         "h": 664,
+         "alt": "Cherry box beside fresh cherries",
+         "crop": [
+          644,
+          664
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "src": "img/cherry-06.webp",
+    "small": "img/cherry-06-800.webp",
+    "w": 2664,
+    "h": 1363,
+    "alt": "Cherry boxes laid out on dark marble"
+   }
+  ]
+ },
+ {
+  "slug": "biscotti-della-nonna",
+  "title": "Biscotti della Nonna",
+  "cardTitle": "BiSCOTTI",
+  "cardAccent": "della Nonna",
+  "discipline": "PK",
+  "size": "third",
+  "services": "Packaging design",
+  "industry": "Food",
+  "year": "2026",
+  "titleArt": {
+   "src": "img/title-biscotti-della-nonna.svg",
+   "w": 734,
+   "h": 214,
+   "width": 84.4
+  },
+  "text": [
+   "For the biscuit sold in Serbia under the Skroz lenja brand, Štark wanted to create a new brand specifically for international markets. The idea was to use the name Della Nonna Biscotti to evoke traditional Italian products of this kind and their classic recipes.",
+   "The design features a beige background and it is rich in typography, with lines serving as distinctive graphic elements for shelf recognition. A natural-looking top-view shot of the product is used to give the packaging an authentic, craft feel."
+  ],
+  "hero": {
+   "src": "img/biscotti-della-nonna-01.webp",
+   "small": "img/biscotti-della-nonna-01-800.webp",
+   "w": 1329,
+   "h": 1371,
+   "alt": "Four Biscotti bags on a green plinth"
+  },
+  "gallery": [
+   {
+    "columns": [
+     {
+      "w": 1317,
+      "lines": [
+       {
+        "src": "img/biscotti-della-nonna-02.webp",
+        "small": "img/biscotti-della-nonna-02-800.webp",
+        "w": 1315,
+        "h": 671,
+        "alt": "Biscotti logo beside rows of cookies",
+        "crop": [
+         1317,
+         672
+        ]
+       },
+       {
+        "src": "img/biscotti-della-nonna-03.webp",
+        "small": "img/biscotti-della-nonna-03-800.webp",
+        "w": 1317,
+        "h": 672,
+        "alt": "Two Biscotti bags and a plate on a wooden table",
+        "crop": [
+         1317,
+         672
+        ]
+       }
+      ]
+     },
+     {
+      "w": 644,
+      "lines": [
+       {
+        "src": "img/biscotti-della-nonna-04.webp",
+        "w": 643,
+        "h": 1372,
+        "alt": "Woman eating a cookie by a river",
+        "crop": [
+         644,
+         1364
+        ]
+       }
+      ]
+     },
+     {
+      "w": 644,
+      "lines": [
+       {
+        "src": "img/biscotti-della-nonna-05.webp",
+        "w": 643,
+        "h": 671,
+        "alt": "Hand holding a blue striped Biscotti bag",
+        "crop": [
+         644,
+         672
+        ]
+       },
+       {
+        "src": "img/biscotti-della-nonna-06.webp",
+        "w": 643,
+        "h": 671,
+        "alt": "Biscotti bag tucked into a tote",
+        "crop": [
+         644,
+         672
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "src": "img/biscotti-della-nonna-07.webp",
+    "small": "img/biscotti-della-nonna-07-800.webp",
+    "w": 2663,
+    "h": 1363,
+    "alt": "Pattern of orange and blue Biscotti bags"
+   }
+  ]
+ },
+ {
+  "slug": "raiffeisen-bank",
+  "title": "Raiffeisen Bank AI assistent",
+  "cardTitle": "RAIFFEISEN BANK",
+  "cardAccent": "AI assistent",
+  "discipline": "UX",
+  "size": "third",
+  "services": "UX/UI",
+  "industry": "Finance",
+  "year": "2026",
+  "titleArt": {
+   "src": "img/title-raiffeisen-bank.svg",
+   "w": 801,
+   "h": 219,
+   "width": 92
+  },
+  "text": [
+   "A UX/UI concept for the Raiffeisen Innovation Case, exploring how AI-powered features can help users make smarter financial decisions and boost engagement in the Raiffeisen mobile banking app. It evolves Rea, Raiffeisen’s existing virtual assistant, from a passive Viber chatbot into a proactive in-app AI financial advisor.",
+   "Its key feature is a personalized home screen widget that encourages users to set savings plans and track progress at a glance, dynamically adapting once a goal is active. Focusing on intuitive interactions, a friendly tone, and motivational feedback, it makes everyday financial management more engaging and effortless."
+  ],
+  "hero": {
+   "src": "img/raiffeisen-bank-01.webp",
+   "small": "img/raiffeisen-bank-01-800.webp",
+   "w": 1364,
+   "h": 1762,
+   "alt": "Rea, the AI assistant, a robot in a pinstripe suit",
+   "pop": true
+  },
+  "gallery": [
+   {
+    "columns": [
+     {
+      "lines": [
+       {
+        "src": "img/raiffeisen-bank-02.webp",
+        "small": "img/raiffeisen-bank-02-800.webp",
+        "w": 1317,
+        "h": 1363,
+        "alt": "Raiffeisen app home screen with the Rea widget",
+        "crop": [
+         1317,
+         1364
+        ]
+       }
+      ]
+     },
+     {
+      "lines": [
+       {
+        "src": "img/raiffeisen-bank-03.webp",
+        "small": "img/raiffeisen-bank-03-800.webp",
+        "w": 1317,
+        "h": 1363,
+        "alt": "Two states of the savings widget",
+        "crop": [
+         1317,
+         1364
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "src": "img/raiffeisen-bank-04.webp",
+    "small": "img/raiffeisen-bank-04-800.webp",
+    "w": 2663,
+    "h": 1362,
+    "alt": "Four app screens: chat, confirmation, about Rea and smart alerts"
+   }
+  ]
+ },
+ {
+  "slug": "zenith-bank",
+  "title": "Zenith Bank",
+  "cardTitle": "ZENITH BANK",
+  "discipline": "UX",
+  "size": "wide",
+  "services": "UX/UI",
+  "industry": "Finance",
+  "year": "2026",
+  "titleArt": {
+   "src": "img/title-zenith-bank.svg",
+   "w": 572,
+   "h": 240,
+   "width": 65.7
+  },
+  "text": [
+   "Zenith bank is a design project developed as part of a UX/UI course. The brief was to design a simple, intuitive and secure mobile app that makes everyday money transfers faster and easier. The app focuses on essential financial features, including quick money transfers, account balance tracking, expense management and scheduled payments.",
+   "The goal was to create an efficient and user-friendly experience that simplifies everyday financial tasks, with a particular focus on younger users who value speed, convenience and better control over their finances."
+  ],
+  "hero": {
+   "src": "img/zenith-bank-01.webp",
+   "small": "img/zenith-bank-01-800.webp",
+   "w": 1329,
+   "h": 1373,
+   "alt": "Zenith Bank splash and welcome screens on two phones"
+  },
+  "focus": [
+   50,
+   30
+  ],
+  "gallery": [
+   {
+    "columns": [
+     {
+      "lines": [
+       {
+        "src": "img/zenith-bank-02.webp",
+        "small": "img/zenith-bank-02-800.webp",
+        "w": 1317,
+        "h": 1363,
+        "alt": "Send money screen with recent contacts",
+        "crop": [
+         1317,
+         1364
+        ]
+       }
+      ]
+     },
+     {
+      "lines": [
+       {
+        "src": "img/zenith-bank-03.webp",
+        "small": "img/zenith-bank-03-800.webp",
+        "w": 1317,
+        "h": 671,
+        "alt": "Account balance and currency conversion screens",
+        "crop": [
+         1317,
+         672
+        ]
+       },
+       {
+        "src": "img/zenith-bank-04.webp",
+        "small": "img/zenith-bank-04-800.webp",
+        "w": 1316,
+        "h": 672,
+        "alt": "Transfer flow on three phones",
+        "crop": [
+         1317,
+         672
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "src": "img/zenith-bank-05.webp",
+    "small": "img/zenith-bank-05-800.webp",
+    "w": 2665,
+    "h": 1365,
+    "alt": "Zenith Bank onboarding screens"
+   }
+  ]
+ },
+ {
+  "slug": "budimo-jaki",
+  "title": "Budimo jaki na delu",
+  "cardTitle": "BUDIMO JAKI",
+  "cardAccent": "na delu",
+  "discipline": "UX",
+  "size": "slim",
+  "services": "UX/UI",
+  "industry": "Health",
+  "year": "2025",
+  "titleArt": {
+   "src": "img/title-budimo-jaki.svg",
+   "w": 746,
+   "h": 253,
+   "width": 85.7
+  },
+  "text": [
+   "In collaboration with illustrator Anka Dragojlović, I developed the visual identity and website for “Budimo jaki na delu”, a campaign by the Institute for Blood Transfusion of Serbia. The goal was to raise awareness about the importance of stem cell donation and encourage more people to register as potential donors.",
+   "The creative approach focused on making this otherwise serious and often intimidating topic more approachable through a series of educational and playful illustrations, engaging video content and friendly visual language. I was responsible for the website’s UX/UI design, as well as a range of printed campaign materials, ensuring a consistent visual experience across digital and print touchpoints."
+  ],
+  "hero": {
+   "src": "img/budimo-jaki-01.webp",
+   "small": "img/budimo-jaki-01-800.webp",
+   "w": 1329,
+   "h": 1372,
+   "alt": "Budimo jaki na delu website on a desktop computer"
+  },
+  "gallery": [
+   {
+    "columns": [
+     {
+      "w": 1611,
+      "lines": [
+       {
+        "src": "img/budimo-jaki-02.webp",
+        "small": "img/budimo-jaki-02-800.webp",
+        "w": 1611,
+        "h": 1363,
+        "alt": "Three donor and patient story cards"
+       }
+      ]
+     },
+     {
+      "w": 1023,
+      "lines": [
+       {
+        "src": "img/budimo-jaki-03.webp",
+        "small": "img/budimo-jaki-03-800.webp",
+        "w": 1023,
+        "h": 1363,
+        "alt": "Story cards on a phone"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "src": "img/budimo-jaki-04.webp",
+    "small": "img/budimo-jaki-04-800.webp",
+    "w": 2664,
+    "h": 1363,
+    "alt": "Mobile pages of the campaign website"
+   }
+  ]
+ },
+ {
+  "slug": "cchbc-handbook",
+  "title": "CCHBC Handbook",
+  "cardTitle": "CCHBC",
+  "cardAccent": "Handbook",
+  "discipline": "PB",
+  "size": "slim",
+  "services": "Publication design",
+  "industry": "FMCG Corporate",
+  "year": "2026",
+  "titleArt": {
+   "src": "img/title-cchbc-handbook.svg",
+   "w": 657,
+   "h": 221,
+   "width": 75.5
+  },
+  "text": [
+   "In collaboration with CCHBC Serbia, I created an employee handbook designed to inspire better habits, personal growth and a healthier work-life balance.",
+   "Through playful halftone illustrations that bring life to corporate content, infographic-inspired layouts and practical psychological tips, the guide explores topics ranging from decision-making and personal goals to everyday performance and overall wellbeing. The visual approach makes information more engaging and easier to understand and absorb, while dedicated journaling pages encourage employees to reflect on their thoughts and feelings throughout the process."
+  ],
+  "hero": {
+   "src": "img/cchbc-handbook-01.webp",
+   "small": "img/cchbc-handbook-01-800.webp",
+   "w": 1329,
+   "h": 1372,
+   "alt": "My Place Handbook with halftone illustrations"
+  },
+  "gallery": [
+   {
+    "columns": [
+     {
+      "lines": [
+       {
+        "src": "img/cchbc-handbook-02.webp",
+        "small": "img/cchbc-handbook-02-800.webp",
+        "w": 1317,
+        "h": 671,
+        "alt": "Handbook sliding out of its red sleeve",
+        "crop": [
+         1317,
+         672
+        ]
+       },
+       {
+        "src": "img/cchbc-handbook-03.webp",
+        "small": "img/cchbc-handbook-03-800.webp",
+        "w": 1317,
+        "h": 672,
+        "alt": "Handbook cover reading My Place to grow",
+        "crop": [
+         1317,
+         672
+        ]
+       }
+      ]
+     },
+     {
+      "lines": [
+       {
+        "src": "img/cchbc-handbook-04.webp",
+        "small": "img/cchbc-handbook-04-800.webp",
+        "w": 1317,
+        "h": 1363,
+        "alt": "Open spread on nutrition for sustainable energy",
+        "crop": [
+         1317,
+         1364
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "src": "img/cchbc-handbook-05.webp",
+    "small": "img/cchbc-handbook-05-800.webp",
+    "w": 2664,
+    "h": 1363,
+    "alt": "Handbook spreads laid out in a grid"
+   }
+  ]
+ },
+ {
+  "slug": "sensitive-content",
+  "title": "Sensitive Content",
+  "cardTitle": "SENSITIVE CONTENT",
+  "discipline": "CS",
+  "size": "wide",
+  "services": "CSR Campaign",
+  "cardServices": "CSR campaign",
+  "industry": "Marketing",
+  "year": "2025",
+  "titleArt": {
+   "src": "img/title-sensitive-content.svg",
+   "w": 818,
+   "h": 244,
+   "width": 94.1
+  },
+  "text": [
+   "A CSR campaign developed for the 2025 Kaktus Festival of Integrated Communications, sponsored by Shoppster. Together with copywriter Aleksandra Nikolić, I co-created a campaign raising awareness of cyberbullying and online harassment by reinterpreting the familiar “Sensitive Content” warning to include harmful language and online abuse.",
+   "Inspired by social media chat interfaces, the visual identity features social media posts, print materials and custom stickers distributed with Shoppster orders, targeting Gen Z. The idea was presented at the final competition, earning 5th place."
+  ],
+  "hero": {
+   "src": "img/sensitive-content-01.webp",
+   "small": "img/sensitive-content-01-800.webp",
+   "w": 1329,
+   "h": 1372,
+   "alt": "Sensitive Content poster in a bus shelter"
+  },
+  "gallery": [
+   {
+    "columns": [
+     {
+      "lines": [
+       {
+        "src": "img/sensitive-content-02.webp",
+        "small": "img/sensitive-content-02-800.webp",
+        "w": 1316,
+        "h": 672,
+        "alt": "Three campaign posts on blue",
+        "crop": [
+         1317,
+         672
+        ]
+       },
+       {
+        "src": "img/sensitive-content-04.webp",
+        "small": "img/sensitive-content-04-800.webp",
+        "w": 1316,
+        "h": 672,
+        "alt": "Blurred comments behind the Sensitive Content symbol",
+        "crop": [
+         1317,
+         672
+        ]
+       }
+      ]
+     },
+     {
+      "lines": [
+       {
+        "src": "img/sensitive-content-03.webp",
+        "small": "img/sensitive-content-03-800.webp",
+        "w": 1317,
+        "h": 671,
+        "alt": "Campaign sticker pack",
+        "crop": [
+         1317,
+         672
+        ]
+       },
+       {
+        "src": "img/sensitive-content-05.webp",
+        "small": "img/sensitive-content-05-800.webp",
+        "w": 1315,
+        "h": 672,
+        "alt": "Billboard on a sunlit wall",
+        "crop": [
+         1317,
+         672
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "lu-vida",
+  "title": "Lu Vida SoMe",
+  "cardTitle": "LU VIDA",
+  "cardAccent": "SoMe",
+  "discipline": "SM",
+  "size": "wide",
+  "services": "Social media",
+  "industry": "Skincare",
+  "year": "2026",
+  "titleArt": {
+   "src": "img/title-lu-vida.svg",
+   "w": 625,
+   "h": 218,
+   "width": 71.8
+  },
+  "text": [
+   "For a local niche organic perfume brand, I created a series of visuals for social media posts. The goal was to convey the sophisticated atmosphere of an authentic individual with a connection to nature.",
+   "Guided by the slogan Back to nature, the color palette and overall aesthetic build directly on this idea, evoking the feel of natural analog photography. I used AI image-generation tools combined with Photoshop to achieve a mood of warmth, nostalgia, and a connection with oneself and nature."
+  ],
+  "hero": {
+   "src": "img/lu-vida-01.webp",
+   "small": "img/lu-vida-01-800.webp",
+   "w": 1328,
+   "h": 1371,
+   "alt": "Lu Vida round emblem on dark green"
+  },
+  "gallery": [
+   {
+    "columns": [
+     {
+      "lines": [
+       {
+        "src": "img/lu-vida-02.webp",
+        "small": "img/lu-vida-02-800.webp",
+        "w": 1316,
+        "h": 671,
+        "alt": "Two Lu Vida posts on green",
+        "crop": [
+         1317,
+         672
+        ],
+        "next": true
+       },
+       {
+        "src": "img/lu-vida-03.webp",
+        "small": "img/lu-vida-03-800.webp",
+        "w": 1317,
+        "h": 672,
+        "alt": "Two Lu Vida posts with handwritten notes",
+        "crop": [
+         1317,
+         672
+        ]
+       }
+      ]
+     },
+     {
+      "lines": [
+       {
+        "src": "img/lu-vida-04.webp",
+        "small": "img/lu-vida-04-800.webp",
+        "w": 1317,
+        "h": 1363,
+        "alt": "Nine-post Lu Vida feed",
+        "crop": [
+         1317,
+         1364
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "noblice",
+  "title": "Noblice SoMe",
+  "cardTitle": "NOBLICE",
+  "cardAccent": "SoMe",
+  "discipline": "SM",
+  "size": "slim",
+  "services": "Social media",
+  "industry": "Food",
+  "year": "2026",
+  "titleArt": {
+   "src": "img/title-noblice.svg",
+   "w": 695,
+   "h": 220,
+   "width": 79.9
+  },
+  "text": [
+   "As part of the agency’s digital team, I developed the visual direction for Noblice’s current social media content, aiming to bring the brand closer to a younger audience.",
+   "Through bold visuals, the brand’s signature color palette, appetizing product imagery and witty, playful copy, the goal was to refresh the brand’s image and move beyond its traditional association with an older audience. The visuals are created using Photoshop and AI tools."
+  ],
+  "hero": {
+   "src": "img/noblice-01.webp",
+   "small": "img/noblice-01-800.webp",
+   "w": 1329,
+   "h": 1372,
+   "alt": "Noblice cookies as binocular lenses on red"
+  },
+  "gallery": [
+   {
+    "columns": [
+     {
+      "lines": [
+       {
+        "src": "img/noblice-02.webp",
+        "small": "img/noblice-02-800.webp",
+        "w": 1317,
+        "h": 671,
+        "alt": "Two Noblice posts on red",
+        "crop": [
+         1317,
+         672
+        ],
+        "next": true
+       },
+       {
+        "src": "img/noblice-03.webp",
+        "small": "img/noblice-03-800.webp",
+        "w": 1317,
+        "h": 672,
+        "alt": "Three Noblice stories",
+        "crop": [
+         1317,
+         672
+        ]
+       }
+      ]
+     },
+     {
+      "lines": [
+       {
+        "src": "img/noblice-04.webp",
+        "small": "img/noblice-04-800.webp",
+        "w": 1317,
+        "h": 1363,
+        "alt": "Nine-post Noblice feed on melted chocolate",
+        "crop": [
+         1317,
+         1364
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

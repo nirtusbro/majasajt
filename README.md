@@ -1,11 +1,13 @@
 # Maja Pavić portfolio
 
-A static site: plain HTML, CSS and a little JavaScript. There is nothing to install or build.
+A static site: plain HTML, CSS and a little JavaScript. The pages are generated from `data/` by `build.js` (Node.js, nothing to install).
 
-## Contact details
+## Editing content
 
-The email, LinkedIn and Instagram links are in the footer of every page (`index.html` and each `work/<project>/index.html`). To change one, search and replace it across all files.
+- **In the browser:** the admin page at `/admin/` (see below).
+- **By hand:** run `git pull` first, since the admin commits to `main`. Change `data/site.json` or `data/projects.json`, run `node build.js`, commit and push.
 
+Do not edit `index.html` or `work/*/index.html` by hand; the next build overwrites them. The build checks the data first, and if something is wrong it stops and the live site stays as it was.
 
 ## Preview locally
 
@@ -17,26 +19,25 @@ or `python -m http.server`, then open the address it prints.
 
 ## Deploy to GitHub Pages
 
-1. Create an empty repository on GitHub.
-2. In this folder, run, using your own repository address:
+Every push to `main` runs `.github/workflows/deploy.yml`, which builds the pages and publishes them. This needs Settings → Pages → Build and deployment → Source set to **GitHub Actions**. All paths are relative, so a custom domain works without changes.
 
-   ```
-   git init -b main
-   git add .
-   git commit -m "Portfolio site"
-   git remote add origin https://github.com/USERNAME/REPOSITORY.git
-   git push -u origin main
-   ```
+## Admin page (`/admin/`)
 
-3. On GitHub, open Settings, then Pages. Under "Build and deployment" choose "Deploy from a branch", then `main` and `/ (root)`, and save.
+For projects (add, edit, reorder, delete), the About text, contact links, ID card and CV. Each publish is one commit on `main`, never forced, so it can be undone with `git revert`.
 
-The site appears at `https://USERNAME.github.io/REPOSITORY/`. All paths are relative, so it also works from a `USERNAME.github.io` repository or a custom domain without changes.
+There is no password or secret in this repository. The page needs an access key: a GitHub **fine-grained** personal access token limited to this repository with **Contents: Read and write** and nothing else. The browser keeps it encrypted with a password chosen on first use (AES-GCM, PBKDF2-SHA256); each device is set up separately with the same token. To cut access off, delete the token on GitHub.
+
+The repository the admin writes to is set at the top of `admin/admin.js` (`CFG`).
 
 ## Structure
 
 ```
-index.html          home page
-work/<project>/     one page per project
+data/site.json      About text, contact links, ID card, disciplines
+data/projects.json  the projects, in home page order
+build.js            checks the data and generates the pages
+index.html          home page (generated)
+work/<project>/     one page per project (generated)
+admin/              the admin page
 css/style.css       all styles; colours are at the top
 js/main.js          discipline filter on the home page
 img/                artwork; -800 files are the smaller versions for phones
