@@ -2,15 +2,10 @@
 
 A static site: plain HTML, CSS and a little JavaScript. There is nothing to install or build.
 
-## Before going live
+## Contact details
 
-Search and replace these across all files (they appear in the footer of every page):
+The email, LinkedIn and Instagram links are in the footer of every page (`index.html` and each `work/<project>/index.html`). To change one, search and replace it across all files.
 
-| Placeholder | Replace with |
-| --- | --- |
-| `YOUR_EMAIL` | the full email address |
-| `YOUR_LINKEDIN` | the LinkedIn profile name, the part after `/in/` |
-| `YOUR_INSTAGRAM` | the Instagram username |
 
 ## Preview locally
 
